@@ -1,0 +1,167 @@
+2026-01-10 22:11:39,224 ERROR dashscope HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+2026-01-10 22:12:40,009 ERROR dashscope HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+2026-01-10 22:16:00,411 ERROR dashscope ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-01-10 22:30:20,527 ERROR app.core.database {"error": "401: \u7528\u6237\u4e0d\u5b58\u5728\u6216\u5df2\u88ab\u7981\u7528", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:30:20.527723Z"}
+2026-01-10 22:30:28,024 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:30:28.024325Z"}
+2026-01-10 22:30:28,255 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:30:28.255873Z"}
+2026-01-10 22:30:28,488 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:30:28.488482Z"}
+2026-01-10 22:30:49,102 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:30:49.102910Z"}
+2026-01-10 22:30:52,119 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:30:52.119660Z"}
+2026-01-10 22:30:53,225 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:30:53.225488Z"}
+2026-01-10 22:31:07,858 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:31:07.857039Z"}
+2026-01-10 22:31:09,785 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:31:09.785021Z"}
+2026-01-10 22:31:10,049 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:31:10.049377Z"}
+2026-01-10 22:31:41,137 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:31:41.137658Z"}
+2026-01-10 22:31:42,300 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:31:42.300329Z"}
+2026-01-10 22:34:55,308 ERROR app.services.user_service {"user_id": 1, "error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "Failed to get user by ID", "logger": "app.services.user_service", "level": "error", "timestamp": "2026-01-10T14:34:55.308657Z"}
+2026-01-10 22:34:55,309 ERROR app.core.database {"error": "401: \u7528\u6237\u4e0d\u5b58\u5728\u6216\u5df2\u88ab\u7981\u7528", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:34:55.309657Z"}
+2026-01-10 22:34:58,588 ERROR app.services.chat_service {"error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "\u83b7\u53d6\u5bf9\u8bdd\u5217\u8868\u5931\u8d25", "logger": "app.services.chat_service", "level": "error", "timestamp": "2026-01-10T14:34:58.588134Z"}
+2026-01-10 22:35:00,637 ERROR app.services.user_service {"username": "12313@qq.com", "error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "Failed to get user by username", "logger": "app.services.user_service", "level": "error", "timestamp": "2026-01-10T14:35:00.637823Z"}
+2026-01-10 22:35:00,638 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:35:00.638925Z"}
+2026-01-10 22:35:02,413 ERROR app.services.user_service {"username": "12313", "error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "Failed to get user by username", "logger": "app.services.user_service", "level": "error", "timestamp": "2026-01-10T14:35:02.413284Z"}
+2026-01-10 22:35:02,413 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:35:02.413284Z"}
+2026-01-10 22:35:05,352 ERROR app.services.user_service {"username": "123", "error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "Failed to get user by username", "logger": "app.services.user_service", "level": "error", "timestamp": "2026-01-10T14:35:05.352573Z"}
+2026-01-10 22:35:05,352 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:35:05.352573Z"}
+2026-01-10 22:35:05,908 ERROR app.services.user_service {"username": "123", "error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "Failed to get user by username", "logger": "app.services.user_service", "level": "error", "timestamp": "2026-01-10T14:35:05.908241Z"}
+2026-01-10 22:35:05,909 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:35:05.909240Z"}
+2026-01-10 22:35:06,341 ERROR app.services.user_service {"username": "123", "error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "Failed to get user by username", "logger": "app.services.user_service", "level": "error", "timestamp": "2026-01-10T14:35:06.341946Z"}
+2026-01-10 22:35:06,341 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:35:06.341946Z"}
+2026-01-10 22:35:06,837 ERROR app.services.user_service {"username": "123", "error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "Failed to get user by username", "logger": "app.services.user_service", "level": "error", "timestamp": "2026-01-10T14:35:06.837416Z"}
+2026-01-10 22:35:06,837 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:35:06.837416Z"}
+2026-01-10 22:35:09,637 ERROR app.services.user_service {"username": "Adalyn", "error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "Failed to get user by username", "logger": "app.services.user_service", "level": "error", "timestamp": "2026-01-10T14:35:09.637173Z"}
+2026-01-10 22:35:09,638 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:35:09.638194Z"}
+2026-01-10 22:35:10,151 ERROR app.services.user_service {"username": "Adalyn", "error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "Failed to get user by username", "logger": "app.services.user_service", "level": "error", "timestamp": "2026-01-10T14:35:10.151563Z"}
+2026-01-10 22:35:10,152 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:35:10.152563Z"}
+2026-01-10 22:38:00,412 ERROR app.services.user_service {"username": "Adalyn", "error": "(sqlite3.OperationalError) unable to open database file\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "Failed to get user by username", "logger": "app.services.user_service", "level": "error", "timestamp": "2026-01-10T14:38:00.412080Z"}
+2026-01-10 22:38:00,413 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:38:00.413274Z"}
+2026-01-10 22:38:08,738 ERROR app.core.database {"error": "(sqlite3.OperationalError) index idx_category_active already exists\n[SQL: CREATE INDEX idx_category_active ON faq (category, is_active)]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)", "event": "\u6570\u636e\u5e93\u521d\u59cb\u5316\u5931\u8d25", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:38:08.724807Z", "exception": "Traceback (most recent call last):\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\engine\\base.py\", line 1967, in _exec_single_context\n    self.dialect.do_execute(\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\engine\\default.py\", line 941, in do_execute\n    cursor.execute(statement, parameters)\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\dialects\\sqlite\\aiosqlite.py\", line 147, in execute\n    self._adapt_connection._handle_exception(error)\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\dialects\\sqlite\\aiosqlite.py\", line 298, in _handle_exception\n    raise error\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\dialects\\sqlite\\aiosqlite.py\", line 129, in execute\n    self.await_(_cursor.execute(operation, parameters))\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\util\\_concurrency_py3k.py\", line 132, in await_only\n    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\util\\_concurrency_py3k.py\", line 196, in greenlet_spawn\n    value = await result\n            ^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\aiosqlite\\cursor.py\", line 40, in execute\n    await self._execute(self._cursor.execute, sql, parameters)\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\aiosqlite\\cursor.py\", line 32, in _execute\n    return await self._conn._execute(fn, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\aiosqlite\\core.py\", line 122, in _execute\n    return await future\n           ^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\aiosqlite\\core.py\", line 105, in run\n    result = function()\n             ^^^^^^^^^^\nsqlite3.OperationalError: index idx_category_active already exists\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\app\\core\\database.py\", line 126, in init_db\n    await conn.run_sync(Base.metadata.create_all, checkfirst=True)\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\ext\\asyncio\\engine.py\", line 886, in run_sync\n    return await greenlet_spawn(\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\util\\_concurrency_py3k.py\", line 201, in greenlet_spawn\n    result = context.throw(*sys.exc_info())\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\sql\\schema.py\", line 5868, in create_all\n    bind._run_ddl_visitor(\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\engine\\base.py\", line 2459, in _run_ddl_visitor\n    visitorcallable(self.dialect, self, **kwargs).traverse_single(element)\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\sql\\visitors.py\", line 664, in traverse_single\n    return meth(obj, **kw)\n           ^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\sql\\ddl.py\", line 918, in visit_metadata\n    self.traverse_single(\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\sql\\visitors.py\", line 664, in traverse_single\n    return meth(obj, **kw)\n           ^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\sql\\ddl.py\", line 960, in visit_table\n    self.traverse_single(index, create_ok=True)\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\sql\\visitors.py\", line 664, in traverse_single\n    return meth(obj, **kw)\n           ^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\sql\\ddl.py\", line 997, in visit_index\n    CreateIndex(index)._invoke_with(self.connection)\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\sql\\ddl.py\", line 314, in _invoke_with\n    return bind.execute(self)\n           ^^^^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\engine\\base.py\", line 1418, in execute\n    return meth(\n           ^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\sql\\ddl.py\", line 180, in _execute_on_connection\n    return connection._execute_ddl(\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\engine\\base.py\", line 1529, in _execute_ddl\n    ret = self._execute_context(\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\engine\\base.py\", line 1846, in _execute_context\n    return self._exec_single_context(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\engine\\base.py\", line 1986, in _exec_single_context\n    self._handle_dbapi_exception(\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\engine\\base.py\", line 2355, in _handle_dbapi_exception\n    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\engine\\base.py\", line 1967, in _exec_single_context\n    self.dialect.do_execute(\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\engine\\default.py\", line 941, in do_execute\n    cursor.execute(statement, parameters)\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\dialects\\sqlite\\aiosqlite.py\", line 147, in execute\n    self._adapt_connection._handle_exception(error)\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\dialects\\sqlite\\aiosqlite.py\", line 298, in _handle_exception\n    raise error\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\dialects\\sqlite\\aiosqlite.py\", line 129, in execute\n    self.await_(_cursor.execute(operation, parameters))\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\util\\_concurrency_py3k.py\", line 132, in await_only\n    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\sqlalchemy\\util\\_concurrency_py3k.py\", line 196, in greenlet_spawn\n    value = await result\n            ^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\aiosqlite\\cursor.py\", line 40, in execute\n    await self._execute(self._cursor.execute, sql, parameters)\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\aiosqlite\\cursor.py\", line 32, in _execute\n    return await self._conn._execute(fn, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\aiosqlite\\core.py\", line 122, in _execute\n    return await future\n           ^^^^^^^^^^^^\n  File \"D:\\envs\\AI_env\\Lib\\site-packages\\aiosqlite\\core.py\", line 105, in run\n    result = function()\n             ^^^^^^^^^^\nsqlalchemy.exc.OperationalError: (sqlite3.OperationalError) index idx_category_active already exists\n[SQL: CREATE INDEX idx_category_active ON faq (category, is_active)]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)"}
+2026-01-10 22:38:16,460 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:38:16.460441Z"}
+2026-01-10 22:38:21,173 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:38:21.173864Z"}
+2026-01-10 22:38:21,982 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:38:21.982238Z"}
+2026-01-10 22:38:24,237 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:38:24.237505Z"}
+2026-01-10 22:38:24,823 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:38:24.823731Z"}
+2026-01-10 22:38:25,313 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:38:25.313160Z"}
+2026-01-10 22:38:36,454 ERROR app.core.database {"error": "401: \u7528\u6237\u540d\u4e0d\u5b58\u5728", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:38:36.454525Z"}
+2026-01-10 22:42:10,252 ERROR app.core.database {"error": "400: \u90ae\u7bb1\u5df2\u88ab\u6ce8\u518c", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T14:42:10.252371Z"}
+2026-01-10 23:00:11,149 ERROR app.core.database {"error": "401: Token expired", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T15:00:11.149789Z"}
+2026-01-10 23:00:11,165 ERROR app.core.database {"error": "401: \u9700\u8981\u767b\u5f55", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T15:00:11.165728Z"}
+2026-01-10 23:49:11,093 ERROR dashscope ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:49:11,095 ERROR app.core.model_manager 调用多模态模型出错：('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:49:11,095 ERROR app.api.v1.endpoints.chat_route ❌ 多模态模型调用失败: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\connectionpool.py", line 716, in urlopen
+    httplib_response = self._make_request(
+                       ^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\connectionpool.py", line 404, in _make_request
+    self._validate_conn(conn)
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\connectionpool.py", line 1061, in _validate_conn
+    conn.connect()
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\connection.py", line 419, in connect
+    self.sock = ssl_wrap_socket(
+                ^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\util\ssl_.py", line 458, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\util\ssl_.py", line 502, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\ssl.py", line 1041, in _create
+    self.do_handshake()
+  File "D:\envs\AI_env\Lib\ssl.py", line 1319, in do_handshake
+    self._sslobj.do_handshake()
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\connectionpool.py", line 802, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\util\retry.py", line 552, in increment
+    raise six.reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\packages\six.py", line 769, in reraise
+    raise value.with_traceback(tb)
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\connectionpool.py", line 716, in urlopen
+    httplib_response = self._make_request(
+                       ^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\connectionpool.py", line 404, in _make_request
+    self._validate_conn(conn)
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\connectionpool.py", line 1061, in _validate_conn
+    conn.connect()
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\connection.py", line 419, in connect
+    self.sock = ssl_wrap_socket(
+                ^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\util\ssl_.py", line 458, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\urllib3\util\ssl_.py", line 502, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\ssl.py", line 1041, in _create
+    self.do_handshake()
+  File "D:\envs\AI_env\Lib\ssl.py", line 1319, in do_handshake
+    self._sslobj.do_handshake()
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\AI_Learning\02_Project\AI-customer-service\backend\app\api\v1\endpoints\chat_route.py", line 1536, in upload_and_chat
+    ai_response = vision_llm.analyze_image(str(absolute_file_path), user_question=user_message)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI_Learning\02_Project\AI-customer-service\backend\app\core\model_manager.py", line 525, in analyze_image
+    return self.call_with_image(prompt, image_path=image_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI_Learning\02_Project\AI-customer-service\backend\app\core\model_manager.py", line 471, in call_with_image
+    response = MultiModalConversation.call(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\dashscope\aigc\multimodal_conversation.py", line 123, in call
+    response = super().call(model=model,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\dashscope\client\base_api.py", line 440, in call
+    return request.call()
+           ^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\dashscope\api_entities\http_request.py", line 103, in call
+    output = next(response)
+             ^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\dashscope\api_entities\http_request.py", line 376, in _handle_request
+    raise e
+  File "D:\envs\AI_env\Lib\site-packages\dashscope\api_entities\http_request.py", line 359, in _handle_request
+    response = session.post(url=self.url,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\site-packages\requests\adapters.py", line 659, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:49:16,112 ERROR dashscope ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:49:22,119 ERROR dashscope ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:49:29,124 ERROR dashscope ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:49:29,124 ERROR app.core.model_manager API调用失败，已重试3次: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:49:29,124 ERROR app.core.model_manager 调用通义千问API出错：('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:50:24,370 ERROR dashscope ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:50:24,370 ERROR app.core.model_manager 调用多模态模型出错：('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:50:24,370 ERROR app.api.v1.endpoints.chat_route ❌ 图片描述生成失败: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:50:29,385 ERROR dashscope ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:50:29,385 ERROR app.core.model_manager 调用多模态模型出错：('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:50:29,385 ERROR app.api.v1.endpoints.chat_route ❌ OCR识别失败: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-01-10 23:51:44,794 ERROR dashscope HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/aigc/text-generation/generation (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+2026-01-10 23:58:45,878 ERROR app.core.database {"error": "401: Token expired", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T15:58:45.878486Z"}
+2026-01-10 23:58:46,113 ERROR app.core.database {"error": "401: \u9700\u8981\u767b\u5f55", "event": "\u5f02\u6b65\u6570\u636e\u5e93\u4f1a\u8bdd\u9519\u8bef", "logger": "app.core.database", "level": "error", "timestamp": "2026-01-10T15:58:46.113154Z"}

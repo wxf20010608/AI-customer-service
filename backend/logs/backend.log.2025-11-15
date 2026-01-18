@@ -1,0 +1,455 @@
+{"event": "\u6302\u8f7d\u9759\u6001\u6587\u4ef6\u76ee\u5f55: D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\uploads -> /uploads", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:44:46.757038Z"}
+Started server process [23960]
+Waiting for application startup.
+{"event": "\u6b63\u5728\u542f\u52a8\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:44:46.908159Z"}
+{"event": "\u6570\u636e\u5e93\u8868\u521b\u5efa\u6210\u529f", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:44:46.921545Z"}
+{"event": "\u521d\u59cb\u6570\u636e\u521b\u5efa\u5b8c\u6210", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:44:46.922068Z"}
+{"event": "\u6570\u636e\u5e93\u521d\u59cb\u5316\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:44:46.922594Z"}
+{"event": "Redis\u5df2\u7981\u7528\uff0c\u5728\u65e0\u7f13\u5b58\u6a21\u5f0f\u4e0b\u8fd0\u884c", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:44:46.922594Z"}
+{"event": "\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf\u542f\u52a8\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:44:46.923609Z"}
+Application startup complete.
+127.0.0.1:63769 - "GET /api/v1/chat/sessions/new HTTP/1.1" 200
+127.0.0.1:50346 - "GET /api/v1/chat/sessions/new HTTP/1.1" 200
+{"username": "Adalyn", "event": "Login attempt", "logger": "app.api.v1.endpoints.auth_route", "level": "info", "timestamp": "2025-11-15T15:44:53.065621Z"}
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+{"user_id": 12, "username": "Adalyn", "event": "User authenticated successfully", "logger": "app.services.user_service", "level": "info", "timestamp": "2025-11-15T15:44:53.266276Z"}
+127.0.0.1:55365 - "POST /api/v1/auth/login HTTP/1.1" 200
+127.0.0.1:50424 - "GET /api/v1/chat/quick-actions HTTP/1.1" 200
+127.0.0.1:50422 - "GET /uploads/images/41e6efa9-8095-45e1-962c-fb96c7cbd6dc.png HTTP/1.1" 304
+127.0.0.1:50430 - "GET /api/v1/chat/intents HTTP/1.1" 200
+127.0.0.1:50426 - "GET /uploads/images/57bd21d1-b5a5-4b8e-9365-6b37e975af1a.png HTTP/1.1" 304
+127.0.0.1:50429 - "GET /uploads/audio/abd15d04-2582-4da5-ae22-f8285467080f.webm HTTP/1.1" 304
+127.0.0.1:62455 - "GET /api/v1/auth/me HTTP/1.1" 200
+127.0.0.1:63791 - "GET /uploads/audio/c30513a9-f30d-43ee-b85d-ca438644bef2.webm HTTP/1.1" 304
+127.0.0.1:63790 - "GET /uploads/audio/39b69827-889c-402a-b849-73aed5a7862c.webm HTTP/1.1" 304
+已设置NO_PROXY以绕过代理
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:44:54.875346Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:44:54.875346Z"}
+{"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:44:54.875346Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:44:54.881494Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:44:54.882998Z"}
+获取到 50 条对话记录
+成功返回 50 条对话记录
+127.0.0.1:63789 - "GET /api/v1/chat/conversations HTTP/1.1" 200
+127.0.0.1:52731 - "GET /api/v1/auth/me HTTP/1.1" 200
+127.0.0.1:56802 - "GET /api/v1/chat/sessions/new HTTP/1.1" 200
+127.0.0.1:62402 - "GET /api/v1/chat/quick-actions HTTP/1.1" 200
+127.0.0.1:57057 - "GET /api/v1/chat/intents HTTP/1.1" 200
+127.0.0.1:57059 - "GET /api/v1/auth/me HTTP/1.1" 200
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:45:04.552853Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:45:04.554170Z"}
+{"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:45:04.554170Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:45:04.563222Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:45:04.563222Z"}
+获取到 50 条对话记录
+成功返回 50 条对话记录
+127.0.0.1:53678 - "GET /api/v1/chat/conversations HTTP/1.1" 200
+127.0.0.1:64359 - "GET /api/v1/auth/me HTTP/1.1" 200
+127.0.0.1:52159 - "GET /api/v1/chat/sessions/new HTTP/1.1" 200
+127.0.0.1:52161 - "GET /api/v1/chat/quick-actions HTTP/1.1" 200
+127.0.0.1:57381 - "GET /api/v1/chat/intents HTTP/1.1" 200
+127.0.0.1:57383 - "GET /api/v1/auth/me HTTP/1.1" 200
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:45:04.931868Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:45:04.931868Z"}
+{"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:45:04.931868Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:45:04.940611Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:45:04.940611Z"}
+获取到 50 条对话记录
+成功返回 50 条对话记录
+127.0.0.1:60408 - "GET /api/v1/chat/conversations HTTP/1.1" 200
+{"event": "ProductService initialized", "logger": "app.services.product_service", "level": "info", "timestamp": "2025-11-15T15:47:01.869858Z"}
+注册MCP工具: search_knowledge
+注册MCP工具: get_product_info
+注册MCP工具: search_products
+注册MCP工具: check_stock
+MCP工具注册完成
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:47:01.870302Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:47:01.870302Z"}
+{"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:47:01.870302Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:47:01.875655Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:47:01.875655Z"}
+ℹ️ 无对话历史（可能是首次对话），session_id=fd47061c-01a8-4b3f-8ab1-c0a71c83e13c
+收到文本消息: session_id=fd47061c-01a8-4b3f-8ab1-c0a71c83e13c, message=erwt, detected_intent=chat, context_intent=None
+{"session_id": "fd47061c-01a8-4b3f-8ab1-c0a71c83e13c", "conversation_id": 181, "title": "Adalyn\uff1a\u95f2\u804a", "event": "\u521b\u5efa\u65b0\u5bf9\u8bdd", "logger": "app.services.chat_service", "level": "info", "timestamp": "2025-11-15T15:47:01.897486Z"}
+业务 'chat' 没有对应的知识库分类，跳过知识库检索
+ℹ️ 业务'chat'没有对应的知识库分类
+创建MCP上下文: session_id=fd47061c-01a8-4b3f-8ab1-c0a71c83e13c
+✅ MCP提示词增强完成，长度: 3161 字符
+🤖 调用大模型
+   - session_id: fd47061c-01a8-4b3f-8ab1-c0a71c83e13c
+   - prompt长度: 3161 字符
+   - 历史消息数: 0
+   - 知识库上下文: 无
+   - 用户消息: erwt...
+   - 识别意图: chat
+调用通义千问API: model=qwen-turbo, temperature=0.70, prompt_length=3161
+✅ API返回有效响应，长度: 35 字符
+✅ 大模型响应成功, 响应长度: 35 字符, 耗时: 1.43s
+   - 响应预览: 您好，您似乎输入了无法识别的内容。如果您有任何问题，欢迎随时向我咨询！...
+✅ 消息已保存到数据库: user_msg_id=963, ai_msg_id=964
+127.0.0.1:59715 - "POST /api/v1/chat/send HTTP/1.1" 200
+Shutting down
+Waiting for application shutdown.
+{"event": "\u6b63\u5728\u5173\u95ed\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:47:21.646514Z"}
+Application shutdown complete.
+Finished server process [23960]
+{"event": "\u6302\u8f7d\u9759\u6001\u6587\u4ef6\u76ee\u5f55: D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\uploads -> /uploads", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:47:25.577308Z"}
+{"event": "\u6b63\u5728\u542f\u52a8\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:47:25.684773Z"}
+{"event": "\u6570\u636e\u5e93\u8868\u521b\u5efa\u6210\u529f", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:47:25.692544Z"}
+{"event": "\u521d\u59cb\u6570\u636e\u521b\u5efa\u5b8c\u6210", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:47:25.693069Z"}
+{"event": "\u6570\u636e\u5e93\u521d\u59cb\u5316\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:47:25.693069Z"}
+{"event": "Redis\u5df2\u7981\u7528\uff0c\u5728\u65e0\u7f13\u5b58\u6a21\u5f0f\u4e0b\u8fd0\u884c", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:47:25.693069Z"}
+{"event": "\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf\u542f\u52a8\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:47:25.693069Z"}
+{"event": "\u6b63\u5728\u5173\u95ed\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:48:25.414838Z"}
+{"event": "\u6302\u8f7d\u9759\u6001\u6587\u4ef6\u76ee\u5f55: D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\uploads -> /uploads", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:48:28.404953Z"}
+{"event": "\u6b63\u5728\u542f\u52a8\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:48:28.490548Z"}
+{"event": "\u6570\u636e\u5e93\u8868\u521b\u5efa\u6210\u529f", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:48:28.497637Z"}
+{"event": "\u521d\u59cb\u6570\u636e\u521b\u5efa\u5b8c\u6210", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:48:28.497637Z"}
+{"event": "\u6570\u636e\u5e93\u521d\u59cb\u5316\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:48:28.497637Z"}
+{"event": "Redis\u5df2\u7981\u7528\uff0c\u5728\u65e0\u7f13\u5b58\u6a21\u5f0f\u4e0b\u8fd0\u884c", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:48:28.497637Z"}
+{"event": "\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf\u542f\u52a8\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:48:28.498787Z"}
+{"event": "ProductService initialized", "logger": "app.services.product_service", "level": "info", "timestamp": "2025-11-15T15:48:28.887514Z"}
+注册MCP工具: search_knowledge
+注册MCP工具: get_product_info
+注册MCP工具: search_products
+注册MCP工具: check_stock
+MCP工具注册完成
+已设置NO_PROXY以绕过代理
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:48:28.890153Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:48:28.890153Z"}
+{"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:48:28.890153Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:48:28.897702Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:48:28.897702Z"}
+✅ 获取到对话历史，共2条消息，session_id=fd47061c-01a8-4b3f-8ab1-c0a71c83e13c
+从对话历史内容推断为售前意图
+保持售前上下文意图
+收到文本消息: session_id=fd47061c-01a8-4b3f-8ab1-c0a71c83e13c, message=WQEQQ, detected_intent=pre_sales, context_intent=pre_sales
+大模型调用失败，使用fallback响应: Logger._log() got an unexpected keyword argument 'session_id'
+收到文件上传请求: session_id=fd47061c-01a8-4b3f-8ab1-c0a71c83e13c, file=优化器与优化方法-水印.pdf, type=application/pdf, message=treqt
+{"event": "ProductService initialized", "logger": "app.services.product_service", "level": "info", "timestamp": "2025-11-15T15:49:06.053772Z"}
+注册MCP工具: search_knowledge
+注册MCP工具: get_product_info
+注册MCP工具: search_products
+注册MCP工具: check_stock
+MCP工具注册完成
+开始处理文件: application/pdf
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:49:06.055900Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:49:06.055900Z"}
+{"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:49:06.055900Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:49:06.061321Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:49:06.061321Z"}
+获取到对话历史，共2条消息
+{"question": "treqt", "results_count": 0, "event": "FAQ\u641c\u7d22\u5b8c\u6210", "logger": "app.services.rag_service", "level": "info", "timestamp": "2025-11-15T15:49:06.075509Z"}
+{"query": "treqt", "results_count": 0, "event": "\u77e5\u8bc6\u5e93\u641c\u7d22\u5b8c\u6210", "logger": "app.services.rag_service", "level": "info", "timestamp": "2025-11-15T15:49:06.079089Z"}
+✅ 找到uploads目录: D:\AI_Learning\02_Project\AI-customer-service\backend\uploads
+使用上传目录: D:\AI_Learning\02_Project\AI-customer-service\backend\uploads\documents
+文件已保存: D:\AI_Learning\02_Project\AI-customer-service\backend\uploads\documents\1ae102f8-6011-42ce-b5c3-d57493779844.pdf
+{"file_path": "D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\uploads\\documents\\1ae102f8-6011-42ce-b5c3-d57493779844.pdf", "text_length": 2823, "event": "PDF\u6587\u672c\u63d0\u53d6\u6210\u529f", "logger": "app.services.multimodal_service", "level": "info", "timestamp": "2025-11-15T15:49:06.372401Z"}
+✅ PDF内容提取成功，长度: 2821
+🔍 检查音频识别条件: content_type=application/pdf, is_default_message=False, recognized_audio_text=False
+创建MCP上下文: session_id=fd47061c-01a8-4b3f-8ab1-c0a71c83e13c
+✅ MCP提示词增强完成（文件上传），长度: 4997 字符
+调用文本模型（文件上传）, prompt长度: 4997
+调用通义千问API: model=qwen-turbo, temperature=0.70, prompt_length=4997
+✅ API返回有效响应，长度: 210 字符
+✅ 大模型响应完成, 响应长度: 210 字符, 耗时: 2.99s
+   - 响应预览: 您上传的文件《优化器与优化方法-水印.pdf》中提到了关于优化器和优化方法的基础原理，特别是针对散点拟合直线的问题。根据您的描述，您似乎想了解如何通过不同的优化器（如SGD、SGD_Momentum等）来优化模型参数，从而实现对散点数据的拟合。
+
+如果您有具体问题，例如：
+- 如何使用SGD进行线性拟合？
+- SGD与SGD_Momentum有什么区别？
+- 如何选择合适的优化器？
+
+请随时告诉我...
+✅ 用户消息已保存到数据库: ID=965, file_url=/uploads/documents/1ae102f8-6011-42ce-b5c3-d57493779844.pdf, message_type=MessageType.FILE
+✅ 文件消息已保存到数据库: user_msg_id=965, ai_msg_id=966
+{"event": "\u6b63\u5728\u5173\u95ed\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:15.533402Z"}
+{"event": "\u6302\u8f7d\u9759\u6001\u6587\u4ef6\u76ee\u5f55: D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\uploads -> /uploads", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:18.738653Z"}
+{"event": "\u6b63\u5728\u542f\u52a8\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:18.832574Z"}
+{"event": "\u6570\u636e\u5e93\u8868\u521b\u5efa\u6210\u529f", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:52:18.839154Z"}
+{"event": "\u521d\u59cb\u6570\u636e\u521b\u5efa\u5b8c\u6210", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:52:18.840157Z"}
+{"event": "\u6570\u636e\u5e93\u521d\u59cb\u5316\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:18.840157Z"}
+{"event": "Redis\u5df2\u7981\u7528\uff0c\u5728\u65e0\u7f13\u5b58\u6a21\u5f0f\u4e0b\u8fd0\u884c", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:18.840157Z"}
+{"event": "\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf\u542f\u52a8\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:18.841156Z"}
+{"event": "\u6302\u8f7d\u9759\u6001\u6587\u4ef6\u76ee\u5f55: D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\uploads -> /uploads", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:21.712167Z"}
+{"event": "\u6b63\u5728\u542f\u52a8\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:21.805731Z"}
+{"event": "\u6570\u636e\u5e93\u8868\u521b\u5efa\u6210\u529f", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:52:21.813251Z"}
+{"event": "\u521d\u59cb\u6570\u636e\u521b\u5efa\u5b8c\u6210", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:52:21.813251Z"}
+{"event": "\u6570\u636e\u5e93\u521d\u59cb\u5316\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:21.813251Z"}
+{"event": "Redis\u5df2\u7981\u7528\uff0c\u5728\u65e0\u7f13\u5b58\u6a21\u5f0f\u4e0b\u8fd0\u884c", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:21.813251Z"}
+{"event": "\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf\u542f\u52a8\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:52:21.814250Z"}
+已设置NO_PROXY以绕过代理
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:53:04.723642Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:53:04.723642Z"}
+{"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:53:04.723642Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:53:04.730166Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:53:04.730166Z"}
+获取到 50 条对话记录
+成功返回 50 条对话记录
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:53:06.037157Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:53:06.037157Z"}
+{"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:53:06.037157Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:53:06.045270Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:53:06.045270Z"}
+获取到 50 条对话记录
+成功返回 50 条对话记录
+{"event": "ProductService initialized", "logger": "app.services.product_service", "level": "info", "timestamp": "2025-11-15T15:53:06.960020Z"}
+注册MCP工具: search_knowledge
+注册MCP工具: get_product_info
+注册MCP工具: search_products
+注册MCP工具: check_stock
+MCP工具注册完成
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:53:06.961023Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:53:06.961023Z"}
+{"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:53:06.961023Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:53:06.966082Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:53:06.966082Z"}
+ℹ️ 无对话历史（可能是首次对话），session_id=cf3b4a42-2758-4315-b8a3-9b40c265e69e
+收到文本消息: session_id=cf3b4a42-2758-4315-b8a3-9b40c265e69e, message=技术支持, detected_intent=problem_solve, context_intent=None
+{"session_id": "cf3b4a42-2758-4315-b8a3-9b40c265e69e", "conversation_id": 182, "title": "Adalyn\uff1a\u6280\u672f\u652f\u6301", "event": "\u521b\u5efa\u65b0\u5bf9\u8bdd", "logger": "app.services.chat_service", "level": "info", "timestamp": "2025-11-15T15:53:06.985869Z"}
+业务 'problem_solve' 没有对应的知识库分类，跳过知识库检索
+ℹ️ 业务'problem_solve'没有对应的知识库分类
+创建MCP上下文: session_id=cf3b4a42-2758-4315-b8a3-9b40c265e69e
+✅ MCP提示词增强完成，长度: 3189 字符
+🤖 调用大模型
+   - session_id: cf3b4a42-2758-4315-b8a3-9b40c265e69e
+   - prompt长度: 3189 字符
+   - 历史消息数: 0
+   - 知识库上下文: 无
+   - 用户消息: 技术支持...
+   - 识别意图: problem_solve
+调用通义千问API: model=qwen-turbo, temperature=0.70, prompt_length=3189
+✅ API返回有效响应，长度: 33 字符
+✅ 大模型响应成功, 响应长度: 33 字符, 耗时: 1.30s
+   - 响应预览: 您好，请问您遇到了什么技术问题？请详细描述一下，我会尽力为您解决。...
+✅ 消息已保存到数据库: user_msg_id=967, ai_msg_id=968
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:54:40.655626Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:54:40.655626Z"}
+{"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:54:40.655626Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:54:40.660870Z"}
+通义千问API已配置，模型：qwen-turbo
+通义千问API已配置，模型：qwen-turbo
+{"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:54:40.660870Z"}
+获取到 50 条对话记录
+成功返回 50 条对话记录
+{"event": "\u6b63\u5728\u5173\u95ed\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:04.041270Z"}
+2025-11-15 23:55:07,670 INFO app.main {"event": "\u6302\u8f7d\u9759\u6001\u6587\u4ef6\u76ee\u5f55: D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\uploads -> /uploads", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:07.670762Z"}
+2025-11-15 23:55:07,756 INFO app.main {"event": "\u6b63\u5728\u542f\u52a8\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:07.756242Z"}
+2025-11-15 23:55:07,763 INFO app.core.database {"event": "\u6570\u636e\u5e93\u8868\u521b\u5efa\u6210\u529f", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:55:07.763244Z"}
+2025-11-15 23:55:07,763 INFO app.core.database {"event": "\u521d\u59cb\u6570\u636e\u521b\u5efa\u5b8c\u6210", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:55:07.763758Z"}
+2025-11-15 23:55:07,763 INFO app.main {"event": "\u6570\u636e\u5e93\u521d\u59cb\u5316\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:07.763758Z"}
+2025-11-15 23:55:07,763 INFO app.main {"event": "Redis\u5df2\u7981\u7528\uff0c\u5728\u65e0\u7f13\u5b58\u6a21\u5f0f\u4e0b\u8fd0\u884c", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:07.763758Z"}
+2025-11-15 23:55:07,763 INFO app.main {"event": "\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf\u542f\u52a8\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:07.763758Z"}
+2025-11-15 23:55:10,480 INFO app.main {"event": "\u6302\u8f7d\u9759\u6001\u6587\u4ef6\u76ee\u5f55: D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\uploads -> /uploads", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:10.480087Z"}
+2025-11-15 23:55:10,611 INFO app.main {"event": "\u6b63\u5728\u542f\u52a8\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:10.611808Z"}
+2025-11-15 23:55:10,623 INFO app.core.database {"event": "\u6570\u636e\u5e93\u8868\u521b\u5efa\u6210\u529f", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:55:10.623159Z"}
+2025-11-15 23:55:10,623 INFO app.core.database {"event": "\u521d\u59cb\u6570\u636e\u521b\u5efa\u5b8c\u6210", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:55:10.623159Z"}
+2025-11-15 23:55:10,623 INFO app.main {"event": "\u6570\u636e\u5e93\u521d\u59cb\u5316\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:10.623683Z"}
+2025-11-15 23:55:10,623 INFO app.main {"event": "Redis\u5df2\u7981\u7528\uff0c\u5728\u65e0\u7f13\u5b58\u6a21\u5f0f\u4e0b\u8fd0\u884c", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:10.623683Z"}
+2025-11-15 23:55:10,624 INFO app.main {"event": "\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf\u542f\u52a8\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:10.624290Z"}
+{"event": "\u6302\u8f7d\u9759\u6001\u6587\u4ef6\u76ee\u5f55: D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\uploads -> /uploads", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:13.535205Z"}
+{"event": "\u6b63\u5728\u542f\u52a8\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:13.627546Z"}
+{"event": "\u6570\u636e\u5e93\u8868\u521b\u5efa\u6210\u529f", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:55:13.634532Z"}
+{"event": "\u521d\u59cb\u6570\u636e\u521b\u5efa\u5b8c\u6210", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:55:13.635538Z"}
+{"event": "\u6570\u636e\u5e93\u521d\u59cb\u5316\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:13.635538Z"}
+{"event": "Redis\u5df2\u7981\u7528\uff0c\u5728\u65e0\u7f13\u5b58\u6a21\u5f0f\u4e0b\u8fd0\u884c", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:13.635538Z"}
+{"event": "\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf\u542f\u52a8\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:13.636059Z"}
+2025-11-15 23:55:16,553 INFO app.main {"event": "\u6302\u8f7d\u9759\u6001\u6587\u4ef6\u76ee\u5f55: D:\\AI_Learning\\02_Project\\AI-customer-service\\backend\\uploads -> /uploads", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:16.553764Z"}
+2025-11-15 23:55:16,650 INFO app.main {"event": "\u6b63\u5728\u542f\u52a8\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf...", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:16.649880Z"}
+2025-11-15 23:55:16,656 INFO app.core.database {"event": "\u6570\u636e\u5e93\u8868\u521b\u5efa\u6210\u529f", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:55:16.656924Z"}
+2025-11-15 23:55:16,656 INFO app.core.database {"event": "\u521d\u59cb\u6570\u636e\u521b\u5efa\u5b8c\u6210", "logger": "app.core.database", "level": "info", "timestamp": "2025-11-15T15:55:16.656924Z"}
+2025-11-15 23:55:16,656 INFO app.main {"event": "\u6570\u636e\u5e93\u521d\u59cb\u5316\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:16.656924Z"}
+2025-11-15 23:55:16,656 INFO app.main {"event": "Redis\u5df2\u7981\u7528\uff0c\u5728\u65e0\u7f13\u5b58\u6a21\u5f0f\u4e0b\u8fd0\u884c", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:16.656924Z"}
+2025-11-15 23:55:16,656 INFO app.main {"event": "\u667a\u80fd\u5ba2\u670d\u7cfb\u7edf\u542f\u52a8\u5b8c\u6210", "logger": "app.main", "level": "info", "timestamp": "2025-11-15T15:55:16.656924Z"}
+2025-11-15 23:55:21,122 INFO app.core.model_manager 已设置NO_PROXY以绕过代理
+2025-11-15 23:55:21,122 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,122 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,122 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,122 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,122 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,122 INFO app.agents.order_agent {"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:55:21.122172Z"}
+2025-11-15 23:55:21,122 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,122 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,122 INFO app.agents.product_agent {"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:55:21.122172Z"}
+2025-11-15 23:55:21,123 INFO app.services.knowledge_service {"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:55:21.123314Z"}
+2025-11-15 23:55:21,128 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,128 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,128 INFO app.agents.order_agent {"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:55:21.128494Z"}
+2025-11-15 23:55:21,128 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,129 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,129 INFO app.agents.product_agent {"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:55:21.129432Z"}
+2025-11-15 23:55:21,134 INFO app.api.v1.endpoints.chat_route 获取对话消息: session_id=5ce9e92d-117b-4715-abfc-ad51c953ba73, limit=100, offset=0
+2025-11-15 23:55:21,148 INFO app.api.v1.endpoints.chat_route 查询到 14 条消息
+2025-11-15 23:55:21,150 INFO app.api.v1.endpoints.chat_route 成功返回 14 条消息
+2025-11-15 23:55:21,485 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,485 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,486 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,486 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,486 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,486 INFO app.agents.order_agent {"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:55:21.486961Z"}
+2025-11-15 23:55:21,486 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,486 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,486 INFO app.agents.product_agent {"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:55:21.486961Z"}
+2025-11-15 23:55:21,486 INFO app.services.knowledge_service {"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:55:21.486961Z"}
+2025-11-15 23:55:21,491 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,491 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,491 INFO app.agents.order_agent {"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:55:21.491961Z"}
+2025-11-15 23:55:21,491 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,491 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:21,491 INFO app.agents.product_agent {"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:55:21.491961Z"}
+2025-11-15 23:55:21,501 INFO app.api.v1.endpoints.chat_route 获取到 50 条对话记录
+2025-11-15 23:55:21,502 INFO app.api.v1.endpoints.chat_route 成功返回 50 条对话记录
+2025-11-15 23:55:41,034 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,034 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,035 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,035 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,035 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,035 INFO app.agents.order_agent {"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:55:41.035663Z"}
+2025-11-15 23:55:41,035 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,035 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,035 INFO app.agents.product_agent {"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:55:41.035663Z"}
+2025-11-15 23:55:41,035 INFO app.services.knowledge_service {"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:55:41.035663Z"}
+2025-11-15 23:55:41,040 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,040 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,040 INFO app.agents.order_agent {"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:55:41.040729Z"}
+2025-11-15 23:55:41,040 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,040 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,041 INFO app.agents.product_agent {"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:55:41.041735Z"}
+2025-11-15 23:55:41,047 INFO app.api.v1.endpoints.chat_route 获取对话消息: session_id=fd47061c-01a8-4b3f-8ab1-c0a71c83e13c, limit=100, offset=0
+2025-11-15 23:55:41,053 INFO app.api.v1.endpoints.chat_route 查询到 4 条消息
+2025-11-15 23:55:41,053 INFO app.api.v1.endpoints.chat_route 成功返回 4 条消息
+2025-11-15 23:55:41,386 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,386 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,386 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,386 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,386 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,386 INFO app.agents.order_agent {"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:55:41.386494Z"}
+2025-11-15 23:55:41,386 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,386 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,386 INFO app.agents.product_agent {"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:55:41.386494Z"}
+2025-11-15 23:55:41,386 INFO app.services.knowledge_service {"event": "KnowledgeService initialized", "logger": "app.services.knowledge_service", "level": "info", "timestamp": "2025-11-15T15:55:41.386494Z"}
+2025-11-15 23:55:41,391 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,392 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,392 INFO app.agents.order_agent {"event": "OrderAgent initialized", "logger": "app.agents.order_agent", "level": "info", "timestamp": "2025-11-15T15:55:41.392441Z"}
+2025-11-15 23:55:41,392 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,392 INFO app.core.model_manager 通义千问API已配置，模型：qwen-turbo
+2025-11-15 23:55:41,392 INFO app.agents.product_agent {"event": "ProductAgent initialized", "logger": "app.agents.product_agent", "level": "info", "timestamp": "2025-11-15T15:55:41.392441Z"}
+2025-11-15 23:55:41,400 INFO app.api.v1.endpoints.chat_route 获取到 50 条对话记录
+2025-11-15 23:55:41,400 INFO app.api.v1.endpoints.chat_route 成功返回 50 条对话记录

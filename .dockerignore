@@ -1,0 +1,32 @@
+# Git
+.git/
+.gitignore
+
+# 文档
+*.md
+README*
+USER_GUIDE*
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker-compose.yml
+.dockerignore
+
+# 临时文件
+*.tmp
+*.bak
+.DS_Store
+
+# 日志
+logs/
+*.log
+
+# 数据文件（通过volume挂载）
+data/
+backend/data/
+backend/uploads/
+

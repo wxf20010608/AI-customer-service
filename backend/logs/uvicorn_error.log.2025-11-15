@@ -1,0 +1,160 @@
+2025-11-15 23:47:25,683 INFO uvicorn.error Started server process [11376]
+2025-11-15 23:47:25,683 INFO uvicorn.error Waiting for application startup.
+2025-11-15 23:47:25,694 INFO uvicorn.error Application startup complete.
+2025-11-15 23:48:25,310 INFO uvicorn.error Shutting down
+2025-11-15 23:48:25,414 INFO uvicorn.error Waiting for application shutdown.
+2025-11-15 23:48:25,415 INFO uvicorn.error Application shutdown complete.
+2025-11-15 23:48:25,415 INFO uvicorn.error Finished server process [11376]
+2025-11-15 23:48:28,490 INFO uvicorn.error Started server process [16280]
+2025-11-15 23:48:28,490 INFO uvicorn.error Waiting for application startup.
+2025-11-15 23:48:28,498 INFO uvicorn.error Application startup complete.
+2025-11-15 23:52:15,425 INFO uvicorn.error Shutting down
+2025-11-15 23:52:15,532 INFO uvicorn.error Waiting for application shutdown.
+2025-11-15 23:52:15,533 INFO uvicorn.error Application shutdown complete.
+2025-11-15 23:52:15,533 INFO uvicorn.error Finished server process [16280]
+2025-11-15 23:52:18,831 INFO uvicorn.error Started server process [11604]
+2025-11-15 23:52:18,831 INFO uvicorn.error Waiting for application startup.
+2025-11-15 23:52:18,841 INFO uvicorn.error Application startup complete.
+2025-11-15 23:52:18,845 ERROR uvicorn.error Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "D:\envs\AI_env\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-11-15 23:52:21,804 INFO uvicorn.error Started server process [4548]
+2025-11-15 23:52:21,804 INFO uvicorn.error Waiting for application startup.
+2025-11-15 23:52:21,814 INFO uvicorn.error Application startup complete.
+2025-11-15 23:55:03,926 INFO uvicorn.error Shutting down
+2025-11-15 23:55:04,040 INFO uvicorn.error Waiting for application shutdown.
+2025-11-15 23:55:04,041 INFO uvicorn.error Application shutdown complete.
+2025-11-15 23:55:04,041 INFO uvicorn.error Finished server process [4548]
+2025-11-15 23:55:07,755 INFO uvicorn.error Started server process [34460]
+2025-11-15 23:55:07,756 INFO uvicorn.error Waiting for application startup.
+2025-11-15 23:55:07,764 INFO uvicorn.error Application startup complete.
+2025-11-15 23:55:07,768 ERROR uvicorn.error Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "D:\envs\AI_env\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-11-15 23:55:10,610 INFO uvicorn.error Started server process [32184]
+2025-11-15 23:55:10,610 INFO uvicorn.error Waiting for application startup.
+2025-11-15 23:55:10,624 INFO uvicorn.error Application startup complete.
+2025-11-15 23:55:10,627 ERROR uvicorn.error Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "D:\envs\AI_env\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-11-15 23:55:13,626 INFO uvicorn.error Started server process [18940]
+2025-11-15 23:55:13,627 INFO uvicorn.error Waiting for application startup.
+2025-11-15 23:55:13,636 INFO uvicorn.error Application startup complete.
+2025-11-15 23:55:13,639 ERROR uvicorn.error Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\envs\AI_env\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "D:\envs\AI_env\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\envs\AI_env\Lib\asyncio\queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-11-15 23:55:16,648 INFO uvicorn.error Started server process [16972]
+2025-11-15 23:55:16,649 INFO uvicorn.error Waiting for application startup.
+2025-11-15 23:55:16,658 INFO uvicorn.error Application startup complete.
